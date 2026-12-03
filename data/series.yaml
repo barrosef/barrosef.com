@@ -101,8 +101,8 @@ ai-fluency:
         en: "Discernment: judging what comes back, and how it got there."
         pt-br: "Discernimento: julgar o que volta, e como chegou lá."
     - number: 5
-      key: null               # planned
-      date: null
+      key: ai-fluency-diligence
+      date: 2026-12-03
       linkedin: null
       summary:
         en: "Diligence: owning the result — creation, transparency and deployment."
