@@ -233,7 +233,7 @@ capacidade de avaliá-los fica mais valiosa, e não menos.
 O que o Discernimento não resolve sozinho é quem responde pelo cupom quando ele
 entrar no ar na segunda, quem precisa saber que uma IA escreveu a maior parte dele
 e se a ferramenta que você usou era a certa para confiar o código de pagamento. Esse
-é o assunto do último episódio, sobre a Diligência: responder pelo resultado, da
+é o assunto do [último episódio, sobre a Diligência](/pt-br/artigos/diligencia-com-ia/): responder pelo resultado, da
 criação à transparência e à implantação.
 
 *Fontes: o [AI Fluency Framework](https://www-cdn.anthropic.com/b383cf6baddbfc72fdf8b0ed533a518e2872d531.pdf)
