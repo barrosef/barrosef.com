@@ -234,7 +234,7 @@ polished outputs, the ability to evaluate them becomes more valuable, not less.
 What Discernment cannot settle on its own is who answers for the coupon when it
 goes live on Monday, who gets told that an AI wrote most of it, and whether the
 tool you used was the right one to trust with the payment code in the first
-place. That is the subject of the last episode, on Diligence: owning the result,
+place. That is the subject of the [last episode, on Diligence](/writing/ai-diligence/): owning the result,
 from creation to transparency to deployment.
 
 *Sources: Anthropic's [AI Fluency Framework](https://www-cdn.anthropic.com/b383cf6baddbfc72fdf8b0ed533a518e2872d531.pdf)
